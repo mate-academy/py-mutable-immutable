@@ -21,9 +21,9 @@ variables = [lucky_number, pi, one_is_a_prime_number, name, my_favourite_films, 
 
 # Defining immutable variable's types
 immutable_types = (int, float, bool, str, tuple, bytes, frozenset)
-sorted_variables = {
-    "mutable":[],
-    "immutable":[]
+result = {
+    "immutable":[],
+    "mutable":[]
 }
 
 for arg in variables:
