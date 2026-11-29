@@ -39,4 +39,4 @@ for arg in variables:
     else:
         sorted_variables["mutable"].append(arg)
 
-print(result)
+print(sorted_variables)
