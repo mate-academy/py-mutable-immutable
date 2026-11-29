@@ -34,9 +34,7 @@ sorted_variables = {
 }
 
 for arg in variables:
-    if type(arg) in immutable_types:
+    if isinstance(arg, immutable_types):
         sorted_variables["immutable"].append(arg)
     else:
         sorted_variables["mutable"].append(arg)
-
-print(sorted_variables)
