@@ -31,7 +31,7 @@ immutable_types = (int, float, bool, str, tuple, bytes, frozenset)
 sorted_variables = {"immutable":[], "mutable":[]}
 
 for arg in variables:
-    if arg in immutable_types:
+    if type(arg) in immutable_types:
         sorted_variables["immutable"].append(arg)
     else:
         sorted_variables["mutable"].append(arg)
