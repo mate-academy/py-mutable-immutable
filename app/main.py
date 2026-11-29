@@ -17,19 +17,26 @@ marks = {
 collection_of_coins = {1, 2, 25}
 
 # Initializing the arguments set
-variables = [lucky_number, pi, one_is_a_prime_number, name, my_favourite_films, profile_info, marks, collection_of_coins]
+variables = [lucky_number, 
+             pi, 
+             one_is_a_prime_number, 
+             name, 
+             my_favourite_films, 
+             profile_info, 
+             marks, 
+             collection_of_coins]
 
 # Defining immutable variable's types
 immutable_types = (int, float, bool, str, tuple, bytes, frozenset)
-result = {
+sorted_variables = {
     "immutable":[],
     "mutable":[]
 }
 
 for arg in variables:
     if type(arg) in immutable_types:
-        result["imutable"].append(arg)
+        sorted_variables["immutable"].append(arg)
     else:
-        result["mutable"].append(arg)
+        sorted_variables["mutable"].append(arg)
 
 print(result)
