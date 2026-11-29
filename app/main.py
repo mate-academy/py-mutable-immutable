@@ -28,10 +28,7 @@ variables = [lucky_number,
 
 # Defining immutable variable's types
 immutable_types = (int, float, bool, str, tuple, bytes, frozenset)
-sorted_variables = {
-    "immutable":[],
-    "mutable":[]
-}
+sorted_variables = {"immutable":[], "mutable":[]}
 
 for arg in variables:
     if isinstance(arg, immutable_types):
