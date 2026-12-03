@@ -30,4 +30,3 @@ sorted_variables = {
         profile_info,
     ],
 }
-printf '\n' >> app/main.py
