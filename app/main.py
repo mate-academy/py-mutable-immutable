@@ -21,12 +21,12 @@ sorted_variables = {
         my_favourite_films,
         marks,
         collection_of_coins,
-    ]
+    ],
     "immutable": [
         name,
         lucky_number,
         pi,
         one_is_a_prime_number,
         profile_info,
-    ]
+    ],
 }
