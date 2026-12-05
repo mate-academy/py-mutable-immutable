@@ -16,4 +16,14 @@ marks = {
 }
 collection_of_coins = {1, 2, 25}
 
-# write your code here
+sorted_variables = {
+    "immutable" : [],
+    "mutable": []
+}
+variables = [lucky_number, pi, one_is_a_prime_number, name,
+             my_favourite_films, profile_info, marks, collection_of_coins]
+for variable_item in variables:
+    if isinstance(variable_item, (int, float, bool, str, tuple)):
+        sorted_variables["immutable"].append(variable_item)
+    else:
+        sorted_variables["mutable"].append(variable_item)
