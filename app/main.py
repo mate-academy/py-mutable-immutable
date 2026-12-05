@@ -1,19 +1,16 @@
-lucky_number = 777
-pi = 3.14
-one_is_a_prime_number = False
-name = "Richard"
-my_favourite_films = [
-    "The Shawshank Redemption",
-    "The Lord of the Rings: The Return of the King",
-    "Pulp Fiction",
-    "The Good, the Bad and the Ugly",
-    "The Matrix",
-]
-profile_info = ("michel", "michel@gmail.com", "12345678")
-marks = {
-    "John": 4,
-    "Sergio": 3,
-}
-collection_of_coins = {1, 2, 25}
+# Immutable data types
+user_name = "William"         	# str
+chapter_number = 6		# int
+target_rate = 0.67		# float
+branch_pair = ("main", "add")	# tuple
 
-# write your code here
+# Mutable data types
+ingredients = ["salt", "onion"] 	# list
+guest_list = {"name": "email"}  # dict
+direction = {"right", "left"}	# set
+buffer_data = bytearray(b"abc")	# bytearray
+
+sorted_variables = {
+    "mutable": [ingredients, guest_list, direction, buffer_data],
+    "immutable": [user_name, chapter_number, target_rate, branch_pair]
+}
