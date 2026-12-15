@@ -16,4 +16,11 @@ marks = {
 }
 collection_of_coins = {1, 2, 25}
 
-# write your code here
+sorted_variables = {
+    "mutable": [
+        # Put variables of types: list, dict, set
+    ],
+    "immutable": [
+        # Put variables of types: int, float, str, bool, tuple (and None)
+    ],
+}
