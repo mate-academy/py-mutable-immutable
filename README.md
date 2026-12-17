@@ -1,14 +1,23 @@
+# Mutable and Immutable
 
-int = 35
-float = 35.99
-str = "Hi"
-tupple = (11,21)
-list = ["a", "b"]
-dict = {"name": "Ann"}
-set = {1, 2, 3}
-tags = {"python", "git"}
+- Read [the guideline](https://github.com/mate-academy/py-task-guideline/blob/main/README.md) before start
+- Implement the task:
+
+There are 8 variables of different data types in the main module.
+
+Your task is to create dictionary `sorted_variables` with two keys: 
+`"mutable"` and `"immutable"`.
+Each value should be equal to a list that contains all variables of corresponding type.
+
+Example with other variables:
+```python
+a = 123
+b = []
+c = "Hi!"
+d = [1, 2]
 
 sorted_variables = {
-    "mutable": [list, dict, set, tags],
-    "immutable": [int, float, str, tupple],
+    "mutable": [b, d],
+    "immutable": [a, c]
 }
+```
