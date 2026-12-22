@@ -17,13 +17,13 @@ marks = {
 collection_of_coins = {1, 2, 25}
 
 
-def classify_variables(**kwargs):
+def classify_variables(**kwargs) -> dict:
     # inner function to check the input
-    def is_immutable(obj):
-        # 1. in, str, float, bool are immutable 
+    def is_immutable(obj) -> bool:
+        # 1. in, str, float, bool are immutable
         if isinstance(obj, (int, float, str, bool, type(None))):
-            return True  
-        # 2. function      
+            return True
+        # 2. function
         elif callable(obj):
             return True
         # 3. for tuple, all elements should be immutable
@@ -32,7 +32,7 @@ def classify_variables(**kwargs):
         # 4. set、list、dict are mutable
         elif isinstance(obj, (set, list, dict)):
             return False
-   
+
     res = {
         "immutable": [],
         "mutable": []
