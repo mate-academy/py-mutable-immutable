@@ -19,7 +19,7 @@ collection_of_coins = {1, 2, 25}
 
 def classify_variables(**kwargs) -> dict:
     # inner function to check the input
-    def is_immutable(obj) -> bool:
+    def is_immutable(obj: object) -> bool:
         # 1. in, str, float, bool are immutable
         if isinstance(obj, (int, float, str, bool, type(None))):
             return True
@@ -40,9 +40,9 @@ def classify_variables(**kwargs) -> dict:
 
     for value in kwargs.values():
         if is_immutable(value):
-            res['immutable'].append(value)
+            res["immutable"].append(value)
         else:
-            res['mutable'].append(value)
+            res["mutable"].append(value)
     return res
 
 
@@ -55,4 +55,4 @@ sorted_variables = classify_variables(
     profile_info=profile_info,
     marks=marks,
     collection_of_coins=collection_of_coins
-)   
+)
