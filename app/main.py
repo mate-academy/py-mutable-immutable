@@ -16,11 +16,12 @@ marks = {
 }
 collection_of_coins = {1, 2, 25}
 
+
 def classify_variables(**kwargs):
     # inner function to check the input
     def is_immutable(obj):
         # 1. in, str, float, bool are immutable 
-        if isinstance(obj, (int, float, str, bool,type(None))):
+        if isinstance(obj, (int, float, str, bool, type(None))):
             return True  
         # 2. function      
         elif callable(obj):
@@ -33,16 +34,17 @@ def classify_variables(**kwargs):
             return False
    
     res = {
-        'immutable': [],
-        'mutable': []
+        "immutable": [],
+        "mutable": []
     }
 
-    for key, value in kwargs.items():
+    for value in kwargs.values():
         if is_immutable(value):
             res['immutable'].append(value)
         else:
             res['mutable'].append(value)
     return res
+
 
 sorted_variables = classify_variables(
     lucky_number=lucky_number,
