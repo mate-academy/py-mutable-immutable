@@ -16,6 +16,6 @@ marks = {
 }
 collection_of_coins = {1, 2, 25}
 
-sorted_variables = ({"mutable": [my_favourite_films, profile_info], 
+sorted_variables = ({"mutable": [my_favourite_films, collection_of_coins, marks], 
                      "immutable": [lucky_number, pi, 
-                                   one_is_a_prime_number, name, marks]})
+                                   one_is_a_prime_number, profile_info, name]})
