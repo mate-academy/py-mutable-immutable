@@ -16,5 +16,4 @@ marks = {
 }
 collection_of_coins = {1, 2, 25}
 
-sorted_variables = {"mutable": [my_favourite_films, profile_info], "immutable": [lucly_number, pi, one_is_a_prime_number, name, marks]}
-#Now AI can check it...
+sorted_variables = {"mutable": [my_favourite_films, profile_info], "immutable": [lucky_number, pi, one_is_a_prime_number, name, marks]}
